@@ -1,0 +1,14 @@
+# Student Task Manager
+
+A simple Python application for managing academic tasks.
+
+The application helps students manage their academic responsibilities.
+
+## Features
+- View academic tasks
+- Simple command-line interface
+
+## Technology
+- Python
+- Git
+- GitHub
