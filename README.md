@@ -2,7 +2,7 @@
 
 A simple Python application for managing academic tasks.
 
-The application helps students manage their academic responsibilities.
+The application helps students create and track their academic tasks.
 
 ## Features
 - View academic tasks
